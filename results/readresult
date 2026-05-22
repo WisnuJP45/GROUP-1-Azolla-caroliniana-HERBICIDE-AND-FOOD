@@ -1,0 +1,37 @@
+# Docking Results
+
+This folder contains molecular docking outputs and interaction analysis for rutin against multiple protein targets.
+
+---
+
+## Binding Energy Summary
+
+| Protein Target | Binding Energy |
+|---|---|
+| iNOS Protein | -8.721 kcal/mol |
+| Oreochromis niloticus CEP120 | -8.087 kcal/mol |
+| Auxin Binding Protein | -6.996 kcal/mol |
+
+---
+
+## Result Interpretation
+
+### iNOS Protein
+
+Strong binding affinity suggests potential anti-inflammatory activity.
+
+### Oreochromis niloticus CEP120
+
+Strong interaction may support fish growth and metabolism.
+
+### Auxin Binding Protein
+
+Moderate interaction indicates possible but limited herbicidal activity.
+
+---
+
+## Docking Workflow
+
+<p align="center">
+  <img src="../images/workflow-procedure-indonesia.jpeg" width="700">
+</p>

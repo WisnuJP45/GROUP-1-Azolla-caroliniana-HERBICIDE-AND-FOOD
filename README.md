@@ -1,1 +1,0 @@
-# GROUP-1-Azolla-caroliniana-HERBICIDE-AND-FOOD
